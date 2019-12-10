@@ -1,0 +1,8 @@
+name: OLDcashJOBS
+version: 1.0.0
+author: DarkPhantom1337
+description: OLDcashJOBS, by DarkPhantom1337
+main: me.darkphantom1337.oldcashjobs.Main
+depend: [Vault, PowerRanks]
+commands:
+  cash:
